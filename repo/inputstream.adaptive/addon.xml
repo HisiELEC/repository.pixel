@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<addon id="inputstream.adaptive" version="22.3.24.1" name="InputStream Adaptive" provider-name="peak3d, Team Kodi">
+<addon id="inputstream.adaptive" version="22.3.24.2" name="InputStream Adaptive" provider-name="peak3d, Team Kodi">
   <requires>
     <import addon="kodi.binary.global.main" minversion="2.0.3" version="2.0.4"/>
     <import addon="kodi.binary.global.gui" minversion="5.15.0" version="5.15.1"/>
